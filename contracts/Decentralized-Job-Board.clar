@@ -242,3 +242,4 @@
 (define-read-only (get-escrow-amount (job-id uint))
   (map-get? escrow-funds job-id)
 )
+
